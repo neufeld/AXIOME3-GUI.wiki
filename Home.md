@@ -64,5 +64,3 @@ _**Note that you need to be able to access the server or compute cluster via ssh
 4. On your local PC, open the web browser, and navigate to `localhost:8080` to use `AXIOME3`.
 
 ### If using PuTTY to access the server
-
-## Known Bugs
