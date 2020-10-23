@@ -1,4 +1,4 @@
-# AXIOME3-GUI wiki
+# AXIOME3 Web Application Wiki
 
 ## Prerequisites
 1. Docker (1.13.0+) https://docs.docker.com/get-docker/
@@ -42,7 +42,7 @@ If you wish to install AXIOME3 in the remote server that is accessible via SSH, 
 ### Usage
 1. Open web browser (currently supports Chrome, Edge, Firefox), and navigate to `localhost:8080` in the address bar.
 
-2. A detailed usage tutorial can be found here.
+2. A detailed usage tutorial can be found [here](https://github.com/neufeld/AXIOME3-GUI/wiki/Tutorial).
 
 ***Note: There are some known installation bugs. See the "Known Issues" section for dealing with the bugs if you ever encounter one***
 
@@ -64,3 +64,5 @@ _**Note that you need to be able to access the server or compute cluster via ssh
 4. On your local PC, open the web browser, and navigate to `localhost:8080` to use `AXIOME3`.
 
 ### If using PuTTY to access the server
+
+## Known Bugs
