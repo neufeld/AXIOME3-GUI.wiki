@@ -61,7 +61,7 @@ _**Note that you need to be able to access the server or compute cluster via ssh
 
 3. Install `AXIOME3-GUI` application as described in [*Installation and Usage*](#installation-and-usage) section.
 
-4. On your local PC, open the web browser, and navigate to `localhost:8080` to use `AXIOME3`.
+4. On your local PC, open web browser, and navigate to `localhost:8080` to use `AXIOME3`.
 
 ### If using PuTTY to access the server
 
