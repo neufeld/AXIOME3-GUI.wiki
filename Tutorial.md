@@ -1,6 +1,6 @@
 # AXIOME3-GUI Usage Tutorial
 
-Prior to following this tutorial, please download sample FASTQ files and manifest file [here](www.google.com)
+Prior to following this tutorial, please download sample FASTQ files and manifest file [here](https://drive.google.com/drive/folders/1gNgV43MtoocF2OVcAXGknE4kJSYIFnFK?usp=sharing)
 
 ## Input Upload
 ### Input file(s)
