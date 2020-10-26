@@ -26,6 +26,17 @@ After downloading input files for the tutorial, make sure to...
 
    Replace `ABSOLUTE_PATH_TO_DIR` with the path to directory FASTQ files are in (if you install the app on a remote server, FASTQ files MUST BE stored on the remote server, and replace `ABSOLUTE_PATH_TO_DIR` with the path to directory __on the server__)
 
+   For example, if you place FASTQ files in `/home/some_user/my_dir`, manifest file would look like the following:
+   ```
+   sample-id,absolute-filepath,direction
+   sample1,/home/some_user/my_dir/sample1_forward.fastq.gz,forward
+   sample1,/home/some_user/my_dir/sample1_reverse.fastq.gz,reverse
+   sample2,/home/some_user/my_dir/sample2_forward.fastq.gz,forward
+   sample2,/home/some_user/my_dir/sample2_reverse.fastq.gz,reverse
+   sample3,/home/some_user/my_dir/sample3_forward.fastq.gz,forward
+   sample3,/home/some_user/my_dir/sample3_reverse.fastq.gz,reverse
+   ```
+
 ## Input Upload
 ### Input file(s)
 
