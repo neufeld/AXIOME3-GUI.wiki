@@ -55,7 +55,7 @@ _**Note that you need to be able to access the server or compute cluster via ssh
 
 `ssh -L 8080:localhost:8080 USERNAME@REMOTE_SERVER` (`-L 8080:localhost:8080` forwards the remote port 8080 to local port 8080)
 
-*Make sure other apps ARE NOT running on port 8080 on local PC and the remote server!*
+*Make sure other apps ARE NOT running on port 8080 on the local PC and the remote server!*
 
 2. Navigate to the direcory to install `AXIOME3-GUI` application.
 
