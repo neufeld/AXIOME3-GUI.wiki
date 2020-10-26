@@ -2,6 +2,29 @@
 
 Prior to following this tutorial, please download input files (FASTQ files, manifest file, metadata file) [here](https://drive.google.com/drive/folders/1gNgV43MtoocF2OVcAXGknE4kJSYIFnFK?usp=sharing)
 
+After downloading input files for the tutorial, make sure to...
+
+1. Place the FASTQ files in the directory of your choice
+
+   Make sure to have FASTQ files on the __same machine as the AXIOME3_GUI app is installed in__
+
+   *If you installed the app on a local computer, store the data on the local computer*
+
+   *If you installed the app on a remote server, store the data on the remote server*
+
+2. Modify 'sample_manifest.txt' file
+   ```
+   sample-id,absolute-filepath,direction
+   sample1,ABSOLUTE_PATH_TO_DIR/sample1_forward.fastq.gz,forward
+   sample1,ABSOLUTE_PATH_TO_DIR/sample1_reverse.fastq.gz,reverse
+   sample2,ABSOLUTE_PATH_TO_DIR/sample2_forward.fastq.gz,forward
+   sample2,ABSOLUTE_PATH_TO_DIR/sample2_reverse.fastq.gz,reverse
+   sample3,ABSOLUTE_PATH_TO_DIR/sample3_forward.fastq.gz,forward
+   sample3,ABSOLUTE_PATH_TO_DIR/sample3_reverse.fastq.gz,reverse
+   ```
+
+   Replace `ABSOLUTE_PATH_TO_DIR` with the path to directory FASTQ files are in
+
 ## Input Upload
 ### Input file(s)
 
