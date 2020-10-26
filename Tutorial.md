@@ -39,6 +39,16 @@ After downloading input files for the tutorial, make sure to...
 
 ## Input Upload
 ### Input file(s)
+1. Manifest file
+2. FASTQ files (stored on the same machine AXIOME3_GUI app is installed)
+
+### Steps
+1. Upload manifest file
+2. Choose options
+   1. Sample Type: Currently, AXIOME3 only supports paired-end reads
+   2. Input Format: 
+   3. multiple run
+
 ![Input upload step 1](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step1.png)
 
 ## Denoise
