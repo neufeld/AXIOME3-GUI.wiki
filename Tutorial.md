@@ -6,7 +6,7 @@ After downloading input files for the tutorial, make sure to...
 
 1. Place the FASTQ files in the directory of your choice
 
-   Make sure to have FASTQ files on the __same machine as the AXIOME3_GUI app is installed in__
+   Make sure to have FASTQ files on the __same machine as the AXIOME3_GUI app is installed__
 
    *If you installed the app on a local computer, store the data on the local computer*
 
