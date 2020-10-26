@@ -23,7 +23,7 @@ After downloading input files for the tutorial, make sure to...
    sample3,ABSOLUTE_PATH_TO_DIR/sample3_reverse.fastq.gz,reverse
    ```
 
-   Replace `ABSOLUTE_PATH_TO_DIR` with the path to directory FASTQ files are in
+   Replace `ABSOLUTE_PATH_TO_DIR` with the path to directory FASTQ files are in (if you install the app on a remote server, FASTQ files MUST BE stored on the remote server, and replace `ABSOLUTE_PATH_TO_DIR` with the path to directory __on the server__)
 
 ## Input Upload
 ### Input file(s)
