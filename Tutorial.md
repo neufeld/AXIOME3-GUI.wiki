@@ -1,5 +1,6 @@
 # AXIOME3-GUI Usage Tutorial
 
+## Input preparation
 Prior to following this tutorial, please download input files (FASTQ files, manifest file, metadata file) [here](https://drive.google.com/drive/folders/1gNgV43MtoocF2OVcAXGknE4kJSYIFnFK?usp=sharing)
 
 After downloading input files for the tutorial, make sure to...
