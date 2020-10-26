@@ -39,7 +39,7 @@ After downloading input files for the tutorial, make sure to...
 
 ## Input Upload
 ### Input file(s)
-
+![Input upload step 1](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step1.png)
 
 ## Denoise
 ### Input file(s)
