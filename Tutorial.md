@@ -135,8 +135,8 @@ After downloading input files for the tutorial, make sure to...
 
    1. trim-left-f: 19 (First 19 bases in the forward reads are adapter sequences, hence remove them)
    2. trim-left-r: 21 (First 21 bases in the reverse reads are adapter sequences, hence remove them)
-   3. trunc-len-f: 250 (No bases removed; Read length is 250 and there are no bases between the 250th base and the end of the sequence)
-   4. trunc-len-r: 250 (No bases removed; Read length is 250 and there are no bases between the 250th base and the end of the sequence)
+   3. trunc-len-f: 240 (Last 10 bases removed; Read length is 250 and there are 10 bases between the 240th base and the end of the sequence)
+   4. trunc-len-r: 240 (Last 10 bases removed; Read length is 250 and there are 10 bases between the 240th base and the end of the sequence)
 
 3. Click `ANALYZE!` to start analysis.
 
