@@ -142,6 +142,9 @@ After downloading input files for the tutorial, make sure to...
 
 ## Analysis
 ### Input(s)
+1. QIIME2 archived feature table (.qza) (output of `Denoise` module)
+2. QIIME2 archived representative sequences (.qza) (output of `Denoise` module)
+3. Metadata file [(refer to the sample metadata file)](#input-preparation)
 
 ## Extension
 ### Input(s)
