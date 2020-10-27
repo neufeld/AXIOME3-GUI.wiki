@@ -119,6 +119,7 @@ After downloading input files for the tutorial, make sure to...
    2. trim-left-r: Position at which reverse sequence should be trimmed starting at the 5\` end
    3. trunc-len-f: Position at which forward sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
    4. trunc-len-r: Position at which reverse sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
+   5. cores: Number of cores to use
 
    `trim-left-f` and `trim-left-r` can be used to remove sequence artifacts (barcode sequence, adapter, and so forth) in the beginning of the sequences (First n bases are removed).
 
