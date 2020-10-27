@@ -45,9 +45,60 @@ After downloading input files for the tutorial, make sure to...
 ### Steps
 1. Upload manifest file
 2. Choose options
-   1. Sample Type: Currently, AXIOME3 only supports paired-end reads
-   2. Input Format: 
-   3. multiple run
+   1. *Sample Type*: Currently, AXIOME3 only supports paired-end reads
+   2. *Input Format*: It has three parts to it: [Single-end or paired-end] + [Phred encoding type] + [Manifest format]
+      
+         * `PairedEndFastqManifestPhred33`: `paired-end` FASTQ file with `Phred+33 encoding` and `default manifest format`
+         * `PairedEndFastqManifestPhred33V2`: `paired-end` FASTQ file with `Phred+33 encoding` and `manifest format V2`
+         * `PairedEndFastqManifestPhred64`: `paired-end` FASTQ file with `Phred+64 encoding` and `default manifest format`
+         * `PairedEndFastqManifestPhred64V2`: `paired-end` FASTQ file with `Phred+64 encoding` and `manifest format V2`
+
+         Most modern FASTQ sequence files are `Phred+33` encoded.
+         
+         ```
+         - Default manifest file format -
+
+         sample-id,absolute-filepath,direction
+         sample_1,/SOME_FOLDER/SAMPLE_1_R1.fastq.gz,forward
+         sample_1,/SOME_FOLDER/SAMPLE_1_R2.fastq.gz,reverse
+         sample_2,/SOME_FOLDER/SAMPLE_2_R1.fastq.gz,forward
+         sample_2,/SOME_FOLDER/SAMPLE_2_R2.fastq.gz,reverse
+
+         - Manifest file format V2-
+
+         sample-id,forward-absolute-filepath,reverse-absolute-filepath
+         sample_1,/SOME_FOLDER/SAMPLE_1_R1.fastq.gz,/SOME_FOLDER/SAMPLE_1_R2.fastq.gz
+         sample_2,/SOME_FOLDER/SAMPLE_2_R1.fastq.gz,/SOME_FOLDER/SAMPLE_2_R2.fastq.gz
+
+         Note different column headers between default and V2 format
+         ```
+
+         For the tutorial, we will be using `PairedEndFastqManifestPhred33` for `Input Format` option.
+   3. multiple run: In case you want to analyze multiple sequencing runs that are not sequenced together, you can check this option to be `yes`
+
+         In order to use this option, you need to add `run_ID` (case sensitive) column to the manifest file like the example below
+         ```
+         - Default manifest file format with multiple run-
+
+         sample-id,absolute-filepath,direction,run_ID
+         sample_1,/SOME_FOLDER/SAMPLE_1_R1.fastq.gz,forward,myRun1
+         sample_1,/SOME_FOLDER/SAMPLE_1_R2.fastq.gz,reverse,myRun1
+         sample_2,/SOME_FOLDER/SAMPLE_2_R1.fastq.gz,forward,myRun2
+         sample_2,/SOME_FOLDER/SAMPLE_2_R2.fastq.gz,reverse,myRun2
+
+         - Manifest file format V2 with multiple run-
+
+         sample-id,forward-absolute-filepath,reverse-absolute-filepath,run_ID
+         sample_1,/SOME_FOLDER/SAMPLE_1_R1.fastq.gz,/SOME_FOLDER/SAMPLE_1_R2.fastq.gz,myRun1
+         sample_2,/SOME_FOLDER/SAMPLE_2_R1.fastq.gz,/SOME_FOLDER/SAMPLE_2_R2.fastq.gz,myRun2
+
+         Note different column headers between default and V2 format
+         ```
+         Using `multiple run` option will separately analyze the samples with same ID instead of analyzing all the samples together.
+
+         For the tutorial, `multiple run` option should be `No`
+
+When you are done uploading input file and choosing options, it should look like the image below. Click `ANALYZE!` to start the analysis.
 
 ![Input upload step 1](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step1.png)
 
