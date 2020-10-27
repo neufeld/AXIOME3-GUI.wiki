@@ -38,7 +38,7 @@ After downloading input files for the tutorial, make sure to...
    ```
 
 ## Input Upload
-### Input file(s)
+### Input(s)
 1. Manifest file
 2. FASTQ files (stored on the same machine AXIOME3_GUI app is installed)
 
@@ -98,15 +98,49 @@ After downloading input files for the tutorial, make sure to...
 
          For the tutorial, `multiple run` option should be `No`
 
-When you are done uploading input file and choosing options, it should look like the image below. Click `ANALYZE!` to start the analysis.
+   When you are done uploading input file and choosing options, it should look like the image below.
 
-![Input upload step 1](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step1.png)
+   ![Input upload step 1](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step1.png)
+
+3. Click `ANALYZE!` to start analysis.
 
 ## Denoise
-### Input file(s)
+### Input(s)
+1. Manifest file
+2. FASTQ files (stored on the same machine AXIOME3_GUI app is installed)
+3. QIIME2 sequence visualization (.qzv) (output of `Input Upload` module)
+
+*Note that it has same inputs as 'Input Upload' module*
+
+### Steps
+1. Prepare manifest file and FASTQ files as described in ['Input Upload'](#input-upload)
+2. Choose options (`Denoise` module has 4 additional options compared to `Input Upload` module)
+   1. trim-left-f: Position at which forward sequence should be trimmed starting at the 5\` end
+   2. trim-left-r: Position at which reverse sequence should be trimmed starting at the 5\` end
+   3. trunc-len-f: Position at which forward sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
+   4. trunc-len-r: Position at which reverse sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
+
+   `trim-left-f` and `trim-left-r` can be used to remove sequence artifacts (barcode sequence, adapter, and so forth) in the beginning of the sequences (First n bases are removed).
+
+   `trunc-len-f` and `trunc-len-r` can be used to remove low quality regions at the end of the sequences (Bases from the n-th base to the end of the sequences are removed).
+
+   You may use [QIIME2 View](https://view.qiime2.org/) to determine low quality regions in the sequences (you will need QIIME2 sequence visualization (.qzv), which is the output of the `Input Upload` module)
+
+   The image below is the visual explanation of these options with hypothetical amplicon sequence.
+
+   ![Denoise option example](https://github.com/neufeld/AXIOME3-GUI/blob/master/frontend/src/Resources/denoise_example.png)
+
+   For the tutorial, we will use the following values.
+
+   1. trim-left-f: 19 (First 19 bases in the forward reads are adapter sequences, hence remove them)
+   2. trim-left-r: 21 (First 21 bases in the reverse reads are adapter sequences, hence remove them)
+   3. trunc-len-f: 250 (No bases removed; Read length is 250 and there are no bases between the 250th base and the end of the sequence)
+   4. trunc-len-r: 250 (No bases removed; Read length is 250 and there are no bases between the 250th base and the end of the sequence)
+
+3. Click `ANALYZE!` to start analysis.
 
 ## Analysis
-### Input file(s)
+### Input(s)
 
 ## Extension
-### Input file(s)
+### Input(s)
