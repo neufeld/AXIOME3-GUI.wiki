@@ -104,6 +104,14 @@ After downloading input files for the tutorial, make sure to...
 
 3. Click `ANALYZE!` to start analysis.
 
+When it's done running, it should look like the following,
+
+![Input upload done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step2.png)
+
+You may click on `View Report` to see the summary report.
+
+![Input upload report](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/input_upload_step3.png)
+
 ## Denoise
 ### Input(s)
 1. Manifest file
@@ -119,7 +127,7 @@ After downloading input files for the tutorial, make sure to...
    2. trim-left-r: Position at which reverse sequence should be trimmed starting at the 5\` end
    3. trunc-len-f: Position at which forward sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
    4. trunc-len-r: Position at which reverse sequence should be truncated starting from the 3\` end. There should still be a minimum 20 nucleotide overlap after truncation
-   5. cores: Number of cores to use
+   5. cores: Number of cores to use (using more cores will also use more RAM due to job parallelization)
 
    `trim-left-f` and `trim-left-r` can be used to remove sequence artifacts (barcode sequence, adapter, and so forth) in the beginning of the sequences (First n bases are removed).
 
@@ -140,11 +148,29 @@ After downloading input files for the tutorial, make sure to...
 
 3. Click `ANALYZE!` to start analysis.
 
+It should take some time to run this module. When it's done running, it should look like the following,
+
+![Denoise done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/denoise_done.png)
+
+You may click on `View Report` to see the summary report.
+
+![Denoise report](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/denoise_report.png)
+
 ## Analysis
 ### Input(s)
 1. QIIME2 archived feature table (.qza) (output of `Denoise` module)
 2. QIIME2 archived representative sequences (.qza) (output of `Denoise` module)
 3. Metadata file [(refer to the sample metadata file)](#input-preparation)
+4. Classifier (optional)
+
+### Steps
+1. Upload inputs to the corresponding fields
+2. You may optionally upload custom trained QIIME2 archived feature-classifier (if you don't upload it, AXIOME3 will use the default Naive-Bayes classifier)
+3. 2. Choose options
+   1. sampling depth: Samples with read count lower than this value will be discarded, and samples with read count higher than this value will be subsampled to this value
+
+   You may refer to the report generated from `Denoise` module to pick an appropriate sampling depth.
+   2. cores: Number of cores to use (using more cores will also use more RAM due to job parallelization)
 
 ## Extension
 ### Input(s)
