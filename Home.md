@@ -42,7 +42,7 @@ If you wish to install AXIOME3 in the remote server that is accessible via SSH, 
 ### Usage
 1. Open web browser (currently supports Chrome, Edge, Firefox), and navigate to `localhost:8080` in the address bar.
 
-2. A detailed usage tutorial can be found [here](https://github.com/neufeld/AXIOME3-GUI/wiki/Tutorial).
+2. A detailed usage tutorial can be found [here](https://github.com/neufeld/AXIOME3-GUI/wiki/Tutorial---Main).
 
 ***Note: There are some known installation bugs. See the "Known Issues" section for dealing with the bugs if you ever encounter one***
 
