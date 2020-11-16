@@ -1,7 +1,14 @@
 ## Extension
 
 ## Input preparation
-Prior to following this tutorial, please download input files (feature table, taxonomy, metadata, environmental metadata) [here](https://drive.google.com/drive/folders/1FiL_X6FimpFHaM_1yojoLbmitjuBm9uF?usp=sharing)
+Prior to following this tutorial, please download input files [here](https://drive.google.com/drive/folders/1FiL_X6FimpFHaM_1yojoLbmitjuBm9uF?usp=sharing)
+
+You should have following files:
+1. PCoA files (weighted/unweighted UniFrac, Bray-Curtis, Jaccard) (.qza)
+2. Feature table (labelled as merged_table.qza)
+3. Taxonomic classification result (labelled as taxonomy.qza)
+4. Metadata file (.tsv)
+5. Environmental metadata file (.tsv)
 
 ### Custom PCoA plot
 PCoA is used to project samples into multidimensional space while maximally preserving the original dissimilarity relationship between the samples.
