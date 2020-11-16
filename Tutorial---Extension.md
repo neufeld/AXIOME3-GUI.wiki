@@ -1,7 +1,7 @@
 ## Extension
 
 ## Input preparation
-Prior to following this tutorial, please download input files (feature table, taxonomy, metadata, environmental metadata) [here]https://drive.google.com/drive/folders/1FiL_X6FimpFHaM_1yojoLbmitjuBm9uF?usp=sharing)
+Prior to following this tutorial, please download input files (feature table, taxonomy, metadata, environmental metadata) [here](https://drive.google.com/drive/folders/1FiL_X6FimpFHaM_1yojoLbmitjuBm9uF?usp=sharing)
 
 ### Custom PCoA plot
 PCoA is used to project samples into multidimensional space while maximally preserving the original dissimilarity relationship between the samples.
