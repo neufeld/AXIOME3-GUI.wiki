@@ -1,8 +1,10 @@
 # Contributing to AXIOME3 development
 You could contribute to AXIOME3 development by providing Python and/or R scripts to analyze or visualize 16S rRNA data.
 
-__Please refer to the general coding guideline below for contribution__
-1. Proper error handling (Raise `AXIOME3Error` for expected errors)
+__Please refer to the general coding guideline below__
+1. Proper error handling
+   
+   _Raise `AXIOME3Error` for expected errors_
    
    AXIOME3Error is a custom error that can be found in `exceptions/exception.py` (you may import it as `from exceptions.exception import AXIOME3Error`)
 2. Your scripts and/or tools are expected to use either QIIME2 outputs (.qza) or QIIME2 derived outputs (exported from .qza files) as inputs.
