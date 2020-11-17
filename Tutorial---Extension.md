@@ -10,7 +10,7 @@ You should have following files:
 4. Metadata file (.tsv)
 5. Environmental metadata file (.tsv)
 
-### Custom PCoA plot
+## Custom PCoA plot
 PCoA is used to project samples into multidimensional space while maximally preserving the original dissimilarity relationship between the samples.
 
 While QIIME2 offers a way to visusalize ordination via emperor plot, you may use AXIOME3 to generate more customizable PCoA plot.
@@ -46,7 +46,7 @@ When it's done running it should look like the following
 ![pcoa plot](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/pcoa_done.png)
 
 Feel free to use other PCoA ordinations generated from different distance metrics.
-### Triplot
+## Triplot
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
 
@@ -72,4 +72,4 @@ Feel free to use other PCoA ordinations generated from different distance metric
 When it's done running it should look like the following
    ![triplot done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/triplot_done.png)
 
-### Bubble plot
+## Bubble plot
