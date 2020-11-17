@@ -25,7 +25,7 @@ While QIIME2 offers a way to visusalize ordination via emperor plot, you may use
 2. Metadata file [(refer to the sample metadata file)](#input-preparation) (it will be used to overlay metadata groups on PCoA ordination)
 
 ### Steps
-For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in the `Analysis` module, and the `sample_metadata.tsv`.
+For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in the `Analysis` module, and `metadata.tsv`.
 
 1. Upload input files
 2. Choose options
@@ -44,7 +44,33 @@ When it's done running it should look like the following
 
 ![pcoa plot]()
 
+Feel free to use other PCoA ordinations generated from different distance metrics.
 ### Triplot
+### Input(s)
+1. QIIME2 archived PCoA artifact (.qza) (output from "Analysis" module)
+   AXIOME3 generates four different types of PCoA ordinations,
+   1. Unweighted UniFrac (named as 'unweighted_unifrac_pcoa.qza')
+   2. Weighted UniFrac (named as 'weighted_unifrac_pcoa.qza')
+   3. Bray-Curtis (named as 'bray_curtis_pcoa.qza')
+   4. Jaccard (named as 'jaccard_pcoa.qza')
+2. Metadata file [(refer to the sample metadata file)](#input-preparation) (it will be used to overlay metadata groups on PCoA ordination)
 
+### Steps
+For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in the `Analysis` module, and `metadata.tsv`.
+
+1. Upload input files
+2. Choose options
+   1. Fill variable: First metadata column to visualize. It will be represented as different colours.
+      Type metadata column name you want to visualize (case sensitive). We will use `Year` for this option.
+   2. Fill variable data type: Fill variable data type; numeric or categorical?
+   3. Shape variable (optional): Second metadata column to visualize. It will be represented as different shapes.
+   4. Colour set: Colour pallette to use to visualize the `Fill variable`. We will use `Paired` (default option).
+   5. You may furthur customize point and plot related options in the `Points Config` and `Plot Layout Config` tabs. (we will skip this for tutorial, but feel free to play around with it)
+
+   ![pcoa step]()
+
+3. Start analysis
+
+When it's done running it should look like the following
 
 ### Bubble plot
