@@ -47,13 +47,18 @@ When it's done running it should look like the following
 Feel free to use other PCoA ordinations generated from different distance metrics.
 ### Triplot
 ### Input(s)
-1. QIIME2 archived PCoA artifact (.qza) (output from "Analysis" module)
-   AXIOME3 generates four different types of PCoA ordinations,
-   1. Unweighted UniFrac (named as 'unweighted_unifrac_pcoa.qza')
-   2. Weighted UniFrac (named as 'weighted_unifrac_pcoa.qza')
-   3. Bray-Curtis (named as 'bray_curtis_pcoa.qza')
-   4. Jaccard (named as 'jaccard_pcoa.qza')
-2. Metadata file [(refer to the sample metadata file)](#input-preparation) (it will be used to overlay metadata groups on PCoA ordination)
+1. Feature table (output of 'Denoise' module)
+
+   - You may use the sample feature table for the tutorial [(labelled as 'merged_table.qza')](#input-preparation)
+2. Taxonomic classification result (output of 'Analysis' module)
+
+   - You may use the sample taxonomic classification file for the tutorial [(labelled as 'taxonomy.qza')](#input-preparation)
+3. Metadata file [(refer to the sample metadata file)](#input-preparation)
+
+   - It will be used to overlay metadata groups on triplot ordination
+4. Environmental metadata file [(refer to the sample environmental metadata file)](#input-preparation)
+
+   - It will be used to project environmental variables onto triplot ordination
 
 ### Steps
 For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in the `Analysis` module, and `metadata.tsv`.
