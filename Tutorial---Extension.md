@@ -73,3 +73,24 @@ When it's done running it should look like the following
    ![triplot done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/triplot_done.png)
 
 ## Bubble plot
+### Input(s)
+1. Feature table (output of 'Denoise' module)
+
+   - You may use the sample feature table for the tutorial [(labelled as 'merged_table.qza')](#input-preparation)
+2. Taxonomic classification result (output of 'Analysis' module)
+
+   - You may use the sample taxonomic classification file for the tutorial [(labelled as 'taxonomy.qza')](#input-preparation)
+3. Metadata file [(refer to the sample metadata file)](#input-preparation)
+
+   - It will be used to overlay metadata groups on triplot ordination
+
+### Steps
+1. Upload input files
+   ![bubbleplot input](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/bubbleplot_input.png)
+2. Choose options
+   ![bubbleplot step](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/bubbleplot_option.png)
+
+3. Start analysis
+
+When it's done running it should look like the following
+   ![bubbleplot done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/bubbleplot_done.png)
