@@ -50,7 +50,7 @@ Feel free to use other PCoA ordinations generated from different distance metric
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
 
-   - You may use the sample feature table for the tutorial [(labelled as 'merged_table.qza')](#input-preparation)
+   - You may use the sample feature table for the tutorial [(click here to download)](https://drive.google.com/file/d/1JRjQ5iHYzV55pyPsxzgtm3QmsJRK1Jjw/view?usp=sharing)
 2. Taxonomic classification result (output of 'Analysis' module)
 
    - You may use the sample taxonomic classification file for the tutorial [(labelled as 'taxonomy.qza')](#input-preparation)
