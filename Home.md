@@ -68,7 +68,7 @@ _**Note that you need to be able to access server or compute cluster via ssh!**_
 ## Email Notification
 You will need gmail credential to use the email notification service. Due to security reason, we did not made the credential file publicly available. If you wish to use this service, please send an email to `sjmin@uwaterloo.ca`
 
-After receiving the credential file from us, place this file in the `backend` directory.
+After receiving the credential file from us, place this file in the `backend` directory to use the email notification service.
 
 ## Known Issues
 Please take a look at [Known Issues section](https://github.com/neufeld/AXIOME3-GUI/wiki/Known-Issues) for more details.
