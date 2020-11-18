@@ -18,11 +18,13 @@ While QIIME2 offers a way to visusalize ordination via emperor plot, you may use
 ### Input(s)
 1. QIIME2 archived PCoA artifact (.qza) (output from "Analysis" module)
    AXIOME3 generates four different types of PCoA ordinations,
-   1. Unweighted UniFrac (named as 'unweighted_unifrac_pcoa.qza')
-   2. Weighted UniFrac (named as 'weighted_unifrac_pcoa.qza')
-   3. Bray-Curtis (named as 'bray_curtis_pcoa.qza')
-   4. Jaccard (named as 'jaccard_pcoa.qza')
-2. Metadata file [(refer to the sample metadata file)](#input-preparation) (it will be used to overlay metadata groups on PCoA ordination)
+   1. Unweighted UniFrac (named as 'unweighted_unifrac_pcoa.qza'). You may use sample Unweighted UniFrac PCoA [(click here to download)](https://drive.google.com/file/d/19pabDJqCgSvfXCy5pi4Wa2sG-pi6Pq52/view?usp=sharing)
+   2. Weighted UniFrac (named as 'weighted_unifrac_pcoa.qza'). You may use sample Weighted UniFrac PCoA [(click here to download)](https://drive.google.com/file/d/1xrWwl_M6qn0Iv8sW505Be7WZZOhMXoy2/view?usp=sharing)
+   3. Bray-Curtis (named as 'bray_curtis_pcoa.qza'). You may use sample Bray-Curtis PCoA [(click here to download)](https://drive.google.com/file/d/1G_Jva4UWUGbGVpo25YmNGH5899dKmXWu/view?usp=sharing)
+   4. Jaccard (named as 'jaccard_pcoa.qza'). You may use sample Jaccard PCoA [(click here to download)](https://drive.google.com/file/d/1xmeDKosjNv0JBGQ-hH1DJ07d5XE2v77n/view?usp=sharing)
+2. Metadata file
+
+   - It will be used to overlay metadata groups on triplot ordination. You may use sample metadata [(click here to download)](https://drive.google.com/file/d/1j16yqP5iZfT63rFyTg1-1U9jG8AXyREw/view?usp=sharing)
 
 ### Steps
 For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in the `Analysis` module, and `metadata.tsv`.
@@ -50,16 +52,16 @@ Feel free to use other PCoA ordinations generated from different distance metric
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
 
-   - You may use the sample feature table for the tutorial [(click here to download)](https://drive.google.com/file/d/1JRjQ5iHYzV55pyPsxzgtm3QmsJRK1Jjw/view?usp=sharing)
+   - You may use sample feature table for the tutorial [(click here to download)](https://drive.google.com/file/d/1JRjQ5iHYzV55pyPsxzgtm3QmsJRK1Jjw/view?usp=sharing)
 2. Taxonomic classification result (output of 'Analysis' module)
 
-   - You may use the sample taxonomic classification file for the tutorial [(labelled as 'taxonomy.qza')](#input-preparation)
-3. Metadata file [(refer to the sample metadata file)](#input-preparation)
+   - You may use sample taxonomic classification file for the tutorial [(click here to download)](https://drive.google.com/file/d/1dI8d2U7ObCI-Cn0Sko0VSeA2WOZhfxnL/view?usp=sharing)
+3. Metadata file
 
-   - It will be used to overlay metadata groups on triplot ordination
-4. Environmental metadata file [(refer to the sample environmental metadata file)](#input-preparation)
+   - It will be used to overlay metadata groups on triplot ordination. You may use sample metadata [(click here to download)](https://drive.google.com/file/d/1j16yqP5iZfT63rFyTg1-1U9jG8AXyREw/view?usp=sharing)
+4. Environmental metadata file
 
-   - It will be used to project environmental variables onto triplot ordination
+   - It will be used to project environmental variables onto triplot ordination. You may use sample environmental metadata [(click here to download)](https://drive.google.com/file/d/1EnmkSkbKKTRby63bbSqBjA9E4IPKuNUK/view?usp=sharing)
 
 ### Steps
 1. Upload input files
@@ -76,13 +78,13 @@ When it's done running it should look like the following
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
 
-   - You may use the sample feature table for the tutorial [(labelled as 'merged_table.qza')](#input-preparation)
+   - You may use sample feature table for the tutorial [(click here to download)](https://drive.google.com/file/d/1JRjQ5iHYzV55pyPsxzgtm3QmsJRK1Jjw/view?usp=sharing)
 2. Taxonomic classification result (output of 'Analysis' module)
 
-   - You may use the sample taxonomic classification file for the tutorial [(labelled as 'taxonomy.qza')](#input-preparation)
-3. Metadata file [(refer to the sample metadata file)](#input-preparation)
+   - You may use sample taxonomic classification file for the tutorial [(click here to download)](https://drive.google.com/file/d/1dI8d2U7ObCI-Cn0Sko0VSeA2WOZhfxnL/view?usp=sharing)
+3. Metadata file
 
-   - It will be used to overlay metadata groups on triplot ordination
+   - It will be used to overlay metadata groups on triplot ordination. You may use sample metadata [(click here to download)](https://drive.google.com/file/d/1j16yqP5iZfT63rFyTg1-1U9jG8AXyREw/view?usp=sharing)
 
 ### Steps
 1. Upload input files
