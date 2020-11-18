@@ -4,6 +4,11 @@
 1. Docker (1.13.0+) https://docs.docker.com/get-docker/
 2. Docker-compose (3.0+) https://docs.docker.com/compose/install/
 
+## Email Notification
+You will need gmail credential to use the email notification service. Due to security reason, we did not make the credential file publicly available. If you wish to use this service, please send an email to `sjmin@uwaterloo.ca`
+
+After receiving the credential file from us, place this file in the `backend` directory to use the email notification service.
+
 ## Installation and Usage
 
 If you wish to install AXIOME3 in the remote server that is accessible via SSH, please take a look at [*Accessing the app installed in the remote server*](#accessing-the-app-installed-in-the-remote-server) section for more details.
@@ -64,11 +69,6 @@ _**Note that you need to be able to access server or compute cluster via ssh!**_
 4. On your local PC, open web browser, and navigate to `localhost:8080` to use `AXIOME3`.
 
 ### If using PuTTY to access the server
-
-## Email Notification
-You will need gmail credential to use the email notification service. Due to security reason, we did not make the credential file publicly available. If you wish to use this service, please send an email to `sjmin@uwaterloo.ca`
-
-After receiving the credential file from us, place this file in the `backend` directory to use the email notification service.
 
 ## Known Issues
 Please take a look at [Known Issues section](https://github.com/neufeld/AXIOME3-GUI/wiki/Known-Issues) for more details.
