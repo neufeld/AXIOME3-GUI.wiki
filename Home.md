@@ -5,7 +5,7 @@
 2. Docker-compose (3.0+) https://docs.docker.com/compose/install/
 
 ## Email Notification
-You will need gmail credential to use the email notification service. Due to security reason, we purposely do not make the credential file publicly available. If you wish to use this service, please send an email to `sjmin@uwaterloo.ca` asking for the credential file.
+You will need a gmail credential to use the email notification service. Due to security reason, we purposely do not make the credential file publicly available. If you wish to use this service, please send an email to `sjmin@uwaterloo.ca` asking for the credential file.
 
 After receiving the credential file, place this file in the `backend` directory to use the email notification service.
 
