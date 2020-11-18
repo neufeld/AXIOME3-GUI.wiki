@@ -32,13 +32,6 @@ For the tutorial, we will be using `bray_curtis_pcoa.qza` that was generated in 
 1. Upload input files
    ![pcoa input](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/pcoa_input.png)
 2. Choose options
-   1. Fill variable: First metadata column to visualize. It will be represented as different colours.
-      Type metadata column name you want to visualize (case sensitive). We will use `Type` for this option.
-   2. Fill variable data type: Fill variable data type; numeric or categorical?
-   3. Shape variable (optional): Second metadata column to visualize. It will be represented as different shapes. We will use 'Group1' for this option.
-   4. Colour set: Colour pallette to use to visualize the `Fill variable`. We will use `Paired` (default option).
-   5. You may furthur customize point and plot related options in the `Points Config` and `Plot Layout Config` tabs. (we will skip this for tutorial, but feel free to play around with it)
-
    ![pcoa step](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/pcoa_option.png)
 
 3. Start analysis
