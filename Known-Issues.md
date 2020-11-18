@@ -1,7 +1,7 @@
 ### Queuing system stops working
 Sometimes, AXIOME3's queuing system stops working for no obvious reasons... In this case you would have to restart AXIOME3.
 
-You may run the following command to restart AXIOME3,
+You may run the following commands in order to restart AXIOME3,
 
 ```
 1. docker-compose -f docker-compose_production.yml down (this command shuts down the app)
