@@ -40,7 +40,9 @@ When it's done running it should look like the following
 
 ![pcoa plot](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/pcoa_done.png)
 
-Feel free to use other PCoA ordinations generated from different distance metrics.
+- Feel free to use other PCoA ordinations that are generated from different dissmilarity metrics.
+
+- Feel free to explore other options too. There are `Points Config` and `Plot Layout Config` as well.
 ## Triplot
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
@@ -67,6 +69,7 @@ Feel free to use other PCoA ordinations generated from different distance metric
 When it's done running it should look like the following
    ![triplot done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/triplot_done.png)
 
+- Feel free to explore other options too. There are `Points Config` and `Plot Layout Config` as well.
 ## Bubble plot
 ### Input(s)
 1. Feature table (output of 'Denoise' module)
@@ -89,3 +92,5 @@ When it's done running it should look like the following
 
 When it's done running it should look like the following
    ![bubbleplot done](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/bubbleplot_done.png)
+
+- Feel free to explore other options too. There are `Points Config` and `Plot Layout Config` as well.
