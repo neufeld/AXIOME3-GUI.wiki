@@ -65,4 +65,5 @@ _**Note that you need to be able to access server or compute cluster via ssh!**_
 
 ### If using PuTTY to access the server
 
-## Known Bugs
+## Known Issues
+Please take a look at [Known Issues section](https://github.com/neufeld/AXIOME3-GUI/wiki/Known-Issues) for more details.
