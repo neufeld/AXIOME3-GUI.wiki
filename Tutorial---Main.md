@@ -164,6 +164,7 @@ Please download outputs of the previous section ('Denoise' module) prior to foll
 2. QIIME2 archived representative sequences (.qza) (output of `Denoise` module)
 3. Metadata file [(refer to the sample metadata file)](#input-preparation)
 4. Classifier (optional)
+   By default, it will use Naive-Bayes classifier trained on SILVA database (release 138). 
 
 ### Steps
 1. Upload inputs to the corresponding fields
