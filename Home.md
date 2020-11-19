@@ -84,3 +84,6 @@ _**Note that you need to be able to access server or compute cluster via ssh!**_
 4. Go back to the `Session` tab, and save this setting (either overwrite to existing one, or save it as a new session), so that you don't have to do this every time you want to use AXIOME3 GUI.
 ## Known Issues
 Please take a look at [Known Issues section](https://github.com/neufeld/AXIOME3-GUI/wiki/Known-Issues) for more details.
+
+## Collaboration
+Please refer to [Collaboration section](https://github.com/neufeld/AXIOME3-GUI/wiki/Collaboration) for more details.
