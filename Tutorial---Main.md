@@ -181,3 +181,6 @@ Please download outputs of the previous section ('Denoise' module) prior to foll
 4. After uploading inputs, start analysis!
 
 Similar to `Input Upload` and `Denoise` modules, you may see the summary report once the job is done running.
+
+## Extension
+There's more tutorial on Extension [here](https://github.com/neufeld/AXIOME3-GUI/wiki/Tutorial---Extension)
