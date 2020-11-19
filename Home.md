@@ -22,7 +22,7 @@ If you wish to install AXIOME3 in the remote server that is accessible via SSH, 
 
    *Make sure AXIOME3-GUI is not already running!*
 
-   *Note that once the above command is run, it will create and save Docker images. After the first installation, you can launch the app with the same command (it will take much less time since the app is alreayd installed.)*
+   *Note that once the above command is run, it will create and save Docker images. After the first installation, you can launch the app with the same command (it will take much less time since the app is already installed.)*
 
    `docker-compose -f docker-compose_production.yml up -d`
 
