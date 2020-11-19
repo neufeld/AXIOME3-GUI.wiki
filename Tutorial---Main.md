@@ -160,8 +160,12 @@ You may click on `View Report` to see the summary report.
 Please download outputs of the previous section ('Denoise' module) prior to following this section.
 
 ### Input(s)
-1. QIIME2 archived feature table (.qza) (output of `Denoise` module)
-2. QIIME2 archived representative sequences (.qza) (output of `Denoise` module)
+1. QIIME2 archived feature table (.qza)
+   - output of `Denoise` module
+   - should be named as 'merged_table.qza'
+2. QIIME2 archived representative sequences (.qza)
+   - output of `Denoise` module
+   - should be named as 'merged_rep_seqs.qza'
 3. Metadata file [(refer to the sample metadata file)](#input-preparation)
 4. Classifier (optional)
    By default, it will use Naive-Bayes classifier trained on SILVA database (release 138). 
