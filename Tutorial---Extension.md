@@ -1,5 +1,3 @@
-## Extension
-
 ## Input preparation
 Prior to following this tutorial, please download input files [here](https://drive.google.com/drive/folders/1FiL_X6FimpFHaM_1yojoLbmitjuBm9uF?usp=sharing)
 
