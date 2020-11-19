@@ -157,6 +157,8 @@ You may click on `View Report` to see the summary report.
 ![Denoise report](https://github.com/neufeld/AXIOME3-GUI/blob/master/tutorial_img/denoise_report.png)
 
 ## Analysis
+Please download outputs of the previous section ('Denoise' module) prior to following this section.
+
 ### Input(s)
 1. QIIME2 archived feature table (.qza) (output of `Denoise` module)
 2. QIIME2 archived representative sequences (.qza) (output of `Denoise` module)
