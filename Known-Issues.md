@@ -1,4 +1,4 @@
-### Installation error
+## Installation Error
 At the end of the installation, if you see a message like below,
 
 ```
@@ -29,5 +29,5 @@ You may run the following commands in order to restart AXIOME3,
 3. docker-compose -f docker-compose_production.yml up -d (this starts the app again)
 ```
 
-### Maximum possible number of colours to render in the Extension module
+## Maximum possible number of colours to render in the Extension module
 Currently, maximum 12 groups can be visualized with different colours in the Extension module.
